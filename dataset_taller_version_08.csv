@@ -1,0 +1,6 @@
+﻿id,nombre,edad,ingreso,ciudad,activo,compras
+1, esteban  rios ,42,5100000,CALI,True,600000|450000
+2,VANESSA  LUNA,29,2600000,bogotá,True,150000|100000
+3,  mauricio leon ,36,1900000,cartagena,False,80000
+4,LORENA  SOTO ,57,6300000,MEDELLÍN,True,850000|400000|300000
+5,  juanita  cruz ,16,500000,neiva,False,
